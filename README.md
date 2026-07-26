@@ -33,7 +33,7 @@ Apps already on your device are recognized by package id; everything else shows 
 | [Cemu](https://github.com/SapphireRhodonite/Cemu) | Wii U | GitHub | SapphireRhodonite's dual-screen fork |
 | [Dolphin](https://dolphin-emu.org/download/) | GameCube / Wii | Official site | |
 | [DuckStation](https://github.com/stenzek/duckstation) | PS1 | Mirror | Official Android APK isn't published on GitHub releases; tracked via community mirror |
-| [Eden](https://git.eden-emu.dev/eden-emu/eden) | Switch | Dev-hosted Forgejo | See [source durability](#source-durability) below. `optimized` build filtered for the Thor's SoC |
+| [Eden](https://git.eden-emu.dev/eden-emu/eden) | Switch | Dev-hosted Forgejo | See [source durability](#source-durability) below. `optimized` build filtered for the Thor's SoC — it installs under the spoofed package id `com.miHoYo.Yuanshen` (Genshin's id, for Adreno driver fast-paths), not `dev.eden.eden_emulator` like the standard build; the config tracks the spoofed id |
 | [EmuCoreV](https://github.com/sashkinbro/EmuCoreV) | PS Vita | GitHub | Custom UI over a Vita3K core; standard (non-parallel) build |
 | [melonDS](https://github.com/rafaelvcaetano/melonDS-android) | DS | GitHub | Native dual-screen support since 2.0.0; see [notes](#melonds-on-two-screens) below |
 | [NetherSX2 Classic](https://github.com/Trixarian/NetherSX2-classic) | PS2 | GitHub | AetherSX2 continuation |
@@ -49,7 +49,7 @@ Apps already on your device are recognized by package id; everything else shows 
 |---|---|---|---|
 | [Cocoon](https://github.com/inssekt/CocoonFE) | Dual-screen launcher | GitHub | [cocoon-shell.com](https://cocoon-shell.com/) |
 | [Argosy Launcher](https://github.com/rommapp/argosy-launcher) | RomM client launcher | GitHub | Browses and downloads games from a self-hosted [RomM](https://github.com/rommapp/romm) server, then launches them in local emulators |
-| [GameNative](https://github.com/utkarshdalal/GameNative) | PC games (Steam/Epic/GOG) | GitHub | |
+| [GameNative](https://github.com/utkarshdalal/GameNative) | PC games (Steam/Epic/GOG) | GitHub | APK filter excludes the `legacy-xr` (Quest headset) build |
 | [GameHub Lite](https://github.com/Producdevity/gamehub-lite) | PC games | GitHub | Upstream ships under the spoofed package id `com.antutu.ABenchMark` — that's intentional, not an error |
 | [Steam Shortcut Generator](https://github.com/NaviVani-dev/Steam-Shortcut-Generator) | Steam shortcuts for frontends | GitHub | |
 | [O2P Tweaks](https://github.com/FeralAI/o2ptweaks.app) | AYN device tweaks | GitHub | Built for the Odin 2 line; runs on the Thor. Optional |
@@ -76,6 +76,16 @@ Recommended settings on the Thor:
 Track DMCA-prone emulators (Switch especially) from the developer's own git host, never from a GitHub mirror. Eden points at `git.eden-emu.dev` (Forgejo) because the GitHub releases mirror has a history of DMCA/451 takedowns — when a mirror dies, Obtainium silently stops updating that app.
 
 For the same reason, avoid bulk-import packs that re-add GitHub mirrors on every sync.
+
+### Known source issues
+
+- **Dolphin** (`dolphin-emu.org`): as of July 2026 the download page returns HTTP 403 to
+  non-browser clients (Cloudflare bot filtering), so Obtainium's update check errors out.
+  Dolphin publishes no GitHub release APKs. F-Droid carries the same versions
+  (`org.dolphinemu.dolphinemu`) but its builds are **signature-incompatible** with the
+  website APKs — switching an existing install to the F-Droid source requires an
+  uninstall and loses settings. Keep the website source and ride out the 403; use the
+  F-Droid version listing to check manually whether you're behind.
 
 ## Cocoon platform configs
 

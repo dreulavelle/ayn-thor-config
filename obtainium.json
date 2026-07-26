@@ -292,7 +292,7 @@
       "apkUrls": "[[\"gamenative-v0.9.2.apk\",\"https://api.github.com/repos/utkarshdalal/GameNative/releases/assets/415967674\"]]",
       "otherAssetUrls": "[[\"v0.9.2.tar.gz\",\"https://api.github.com/repos/utkarshdalal/GameNative/tarball/v0.9.2\"],[\"v0.9.2.zip\",\"https://api.github.com/repos/utkarshdalal/GameNative/zipball/v0.9.2\"]]",
       "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false,\"includeZips\":false,\"zippedApkFilterRegEx\":\"\"}",
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"legacy-xr\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false,\"includeZips\":false,\"zippedApkFilterRegEx\":\"\"}",
       "lastUpdateCheck": 1780542317064511,
       "pinned": false,
       "categories": [
@@ -327,7 +327,7 @@
       "pendingRepoRenameUrl": null
     },
     {
-      "id": "dev.eden.eden_emulator",
+      "id": "com.miHoYo.Yuanshen",
       "url": "https://git.eden-emu.dev/eden-emu/eden",
       "author": "eden-emu",
       "name": "Eden",
