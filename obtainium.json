@@ -420,8 +420,8 @@
       "author": "chosen-man",
       "name": "Driver Driver",
       "installedVersion": null,
-      "latestVersion": "0.9.3",
-      "apkUrls": "[[\"Driver-Driver-v0.9.3.apk\",\"https://api.github.com/repos/chosen-man/driver-driver/releases/assets/953973863\"]]",
+      "latestVersion": "0.9.4",
+      "apkUrls": "[[\"Driver-Driver-v0.9.4.apk\",\"https://api.github.com/repos/chosen-man/driver-driver/releases/assets/968008480\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":false,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":true,\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"^v(.+)$\",\"matchGroupToUse\":\"$1\",\"versionDetection\":false,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"^Driver-Driver-v[0-9.]+\\\\.apk$\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Driver Driver\",\"appAuthor\":\"Chosen Man Studio\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Save Turnip ZIPs by creator and note which driver worked for each game.\\nReleases - https://github.com/chosen-man/driver-driver/releases/latest\\nAPK license - https://github.com/chosen-man/driver-driver/blob/main/LICENSE\",\"refreshBeforeDownload\":false,\"includeZips\":false,\"zippedApkFilterRegEx\":\"\"}",
@@ -430,7 +430,7 @@
       "categories": [
         "Utilities"
       ],
-      "releaseDate": 1798398999000000,
+      "releaseDate": 1798585448000000,
       "changeLog": null,
       "overrideSource": "GitHub",
       "allowIdChange": false,
