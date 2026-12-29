@@ -8,7 +8,7 @@ Sideloaded apps don't auto-update. [Obtainium](https://github.com/ImranR98/Obtai
 
 | File | Purpose |
 |---|---|
-| `obtainium.json` | Full Obtainium app list (20 apps) |
+| `obtainium.json` | Full Obtainium app list (22 apps) |
 | `cocoon/xbox360-platform.json` | Custom Cocoon platform: Xbox 360 via X360 Mobile |
 | `cocoon/psvita-platform.json` | Custom Cocoon platform: PS Vita via Vita3K or EmuCoreV |
 | `cocoon/ps3-platform.json` | Custom Cocoon platform: PS3 via RPCSX |
@@ -54,6 +54,7 @@ Apps already on your device are recognized by package id; everything else shows 
 | [Steam Shortcut Generator](https://github.com/NaviVani-dev/Steam-Shortcut-Generator) | Steam shortcuts for frontends | GitHub | |
 | [O2P Tweaks](https://github.com/FeralAI/o2ptweaks.app) | AYN device tweaks | GitHub | Built for the Odin 2 line; runs on the Thor. Optional |
 | [AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) | GPU drivers | GitHub | Track-only: notifies of new Adreno driver releases, installed manually inside each emulator |
+| [Driver Driver](https://github.com/chosen-man/driver-driver) | GPU driver manager | GitHub | Optional. Save Turnip ZIPs by creator and note which build worked for each game. Import the ZIP in your emulator. |
 | [Obtainium](https://github.com/ImranR98/Obtainium) | App updater | GitHub | Updates itself |
 
 ## melonDS on two screens
